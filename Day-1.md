@@ -4,6 +4,7 @@
 - Just gonna throw my Github account here so I won't forget: **Spicyeyeses**
 - Also started this wiki and created a repository. 
 - Created a designated folder for this lesson's work.
+- Get to learn the basics about creating websites.
 - Created my first html file. YAY
 
 ## Important Things to keep in mind:
