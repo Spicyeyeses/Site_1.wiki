@@ -7,4 +7,5 @@
 
 ## Important Things to keep in mind:
 - Never put space in a file or folder name. Why? Because space can be misinterpreted by other software as other things.
+- Make sure to name your home page **index.html** because it would then be automatically be recognized by whatever system is going through the file that this file is the default page
 
