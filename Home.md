@@ -1,1 +1,1 @@
-Welcome to the Site_1 wiki!
+**WELCOME to JOHN's Github Wiki**
