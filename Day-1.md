@@ -4,3 +4,6 @@
 2. Just gonna throw my Github account here so I won't forget: **Spicyeyeses**
 3. Also started this wiki and created a repository. 
 
+## Important Things to keep in mind:
+- Never put space in a file or folder name. Why? Because space can be misinterpreted by other software as other things.
+
