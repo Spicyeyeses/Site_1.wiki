@@ -4,6 +4,7 @@
 - Just gonna throw my Github account here so I won't forget: **Spicyeyeses**
 - Also started this wiki and created a repository. 
 - Created a designated folder for this lesson's work.
+- Created my first html file. YAY
 
 ## Important Things to keep in mind:
 - Never put space in a file or folder name. Why? Because space can be misinterpreted by other software as other things.
