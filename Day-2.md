@@ -7,5 +7,5 @@
 ## Important Notes
 - Have the images you want to use downloaded to the work folder so you can use the name of the file directly.
 - Inline css is style property inside a tag
-- Internal css is <style> tag with styles inside and then applied
+- Internal css is **<style>** tag with styles inside and then applied
 
