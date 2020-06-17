@@ -3,6 +3,7 @@
 - Learnt about external css 
 - Learnt about creating a navigation bar
 - Learnt about creating multiple pages and linking them using `<a href="">` `</a>` and the `<link>` tags.
+- Created my own navigation bar and added more web pages to my personal website
 ## Important Notes
 - `<img src="">` - The tag which would include an image
 - `<a href="">` `</a>` - The tag which would create a hyperlink for a text
