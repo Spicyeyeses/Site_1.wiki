@@ -1,5 +1,8 @@
 ## Day 3 Notes - Process
 - Review the last lessons and did a quiz.
+- Learnt about external css 
+- Learnt about creating a navigation bar
+- Learnt about creating multiple pages and linking them using `<a href="">` `</a>` and the `<link>` tags.
 ## Important Notes
 - `<img src="">` - The tag which would include an image
 - `<a href="">` `</a>` - The tag which would create a hyperlink for a text
