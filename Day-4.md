@@ -3,6 +3,7 @@
 - Started to customize my website more detailedly
 - Learnt about more css customizations like `float`, `margins`
 - Learnt about `<iframe>` `</iframe>`, a tag that allows you to important things from other websites.
+- Learnt about how to use web components, available resources such as **W3School**
 
 ## Important Notes
 - Alway remember to name your default page `index.html`
