@@ -1,6 +1,9 @@
 ## Day 4 notes - Process
-- Review and did a quiz on the things we learnt from the previous lessons.
-- Started to customize my website more detailedly.
+- Review and did a quiz on the things we learnt from the previous lessons
+- Started to customize my website more detailedly
+- Learnt about more css customizations like `float`, `margins`
+- Learnt about `<iframe>` `</iframe>`, a tag that allows you to important things from other websites.
 
 ## Important Notes
 - Alway remember to name your default page `index.html`
+- For a tag's class `<class="XXX">`, you will need to start the name with a dot in the css: `.XXX`
