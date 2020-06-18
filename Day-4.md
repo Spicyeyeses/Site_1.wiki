@@ -6,4 +6,4 @@
 
 ## Important Notes
 - Alway remember to name your default page `index.html`
-- For a tag's class `<class="XXX">`, you will need to start the name with a dot in the css: `.XXX`
+- For a tag's class `<class="XXX">`, you will need to start the name with a dot in the css: `.XXX{}`
