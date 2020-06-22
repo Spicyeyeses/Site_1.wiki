@@ -4,6 +4,7 @@
 - Learnt about javascript
 - Learnt about how to use the `<script>` `</script>` tags to insert javascript
 - Learnt about specific javascript functions such as `alert()`
+- Learnt about datatypes like strings, numbers, booleans, etc.
 ## Important Notes
 - Make sure to do proper indentations on your page so it would look clean and neat
 - Make sure to upload all the source files on to the GitHub: images, gifs, etc.
