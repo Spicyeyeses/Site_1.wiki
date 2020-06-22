@@ -6,4 +6,3 @@
 ## Important Notes
 - Make sure to do proper indentations on your page so it would look clean and neat
 - Make sure to upload all the source files on to the github: images, gifs, etc.
-- saaaq11111111111111111111111111111111111111111111111
