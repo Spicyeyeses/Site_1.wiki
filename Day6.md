@@ -8,3 +8,4 @@
 - Make sure to do proper indentations on your page so it would look clean and neat
 - Make sure to upload all the source files on to the GitHub: images, gifs, etc.
 - Number 1 rule of javascript: **Everything run sequentially**
+- Adding strings together or a string and a number will concatenate them together.
