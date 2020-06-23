@@ -5,14 +5,14 @@
 2. Javascript is the programming language for the web
 ### Datatypes Review
 - This ia a string
- ```x = "Hello World"; ```
-- // This is an integer
- ```x = 13; ```
-- // This is a float
- ```x = π; ```
-- // This is a boolean
- ```x = true; ```
-- // This is an array
- ```x = ['hellow_world','test','lol']```
+   ```x = "Hello World"; ```
+- This is an integer
+   ```x = 13; ```
+- This is a float
+   ```x = π; ```
+- This is a boolean
+   ```x = true; ```
+- This is an array
+   ```x = ['hellow_world','test','lol']```
 
 - Learnt about how to test conditions
