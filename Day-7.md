@@ -1,16 +1,18 @@
 ## Day 7 Process
 - Review the things we learnt from the previous classes
-**Javascript Review**
+### Javascript Review
 1. Javascript only works in a browser within the`<script>` tag.
 2. Javascript is the programming language for the web
 ### Datatypes Review
 - This ia a string
-- ```x = "Hello World"; ```
+ ```x = "Hello World"; ```
 - // This is an integer
-- ```x = 13; ```
+ ```x = 13; ```
 - // This is a float
-- ```x = π; ```
+ ```x = π; ```
 - // This is a boolean
-- ```x = true; ```
+ ```x = true; ```
 - // This is an array
-- ```x = ['hellow_world','test','lol']```
+ ```x = ['hellow_world','test','lol']```
+
+- Learnt about how to test conditions
