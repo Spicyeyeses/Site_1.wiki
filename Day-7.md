@@ -25,4 +25,9 @@ if (x > 0) {
 - This is an array
    ```x = ['hellow_world','test','lol']```
 
+## Important notes
+- Math in javascript follows order of operations **BEDMAS** : brackets, exponents, division, multiplication, addition, subtraction
+- Common math symbols  `<` less then, `>` greater then, `=` assign value, `==` test equality, `!=` not equal, `*` multiply, `/` division
+
+
 
