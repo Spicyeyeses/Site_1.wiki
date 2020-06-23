@@ -16,3 +16,11 @@
    ```x = ['hellow_world','test','lol']```
 
 - Learnt about how to test conditions
+
+```
+x = 5;
+if (x > 0) {
+    console.log("true");
+} else if (x < 0) {
+    console.log("false");
+```
