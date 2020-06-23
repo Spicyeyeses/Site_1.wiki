@@ -1,4 +1,4 @@
-## Day6 - Process
+## Day 6 - Process
 - Went through the show and tell and get to see everybody's page.
 - Learnt about the hex colour code `#FFFFFF`
 - Learnt about javascript
