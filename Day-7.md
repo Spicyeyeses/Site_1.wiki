@@ -4,13 +4,13 @@
 1. Javascript only works in a browser within the`<script>` tag.
 2. Javascript is the programming language for the web
 **Data Types Review**
-```
-x = "Hello World"; 
-_// This is a string_
-x = 13; 
-_// This is an integer_
-x = π; 
-_// This is a float_
-x = true; 
-_// This is a boolean_
-```
+// This ia a string
+```x = "Hello World"; ```
+// This is an integer
+```x = 13; ```
+// This is a float
+```x = π; ```
+// This is a boolean
+```x = true; ```
+// This is an array
+```x = ['hellow_world','test','lol']```
