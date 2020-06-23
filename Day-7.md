@@ -6,11 +6,11 @@
 **Data Types Review**
 ```
 x = "Hello World"; 
-// This is a string
+_// This is a string_
 x = 13; 
-// This is an integer
+_// This is an integer_
 x = π; 
-// This is a float
+_// This is a float_
 x = true; 
-// This is a boolean
+_// This is a boolean_
 ```
