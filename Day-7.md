@@ -3,7 +3,7 @@
 **Javascript Review**
 1. Javascript only works in a browser within the`<script>` tag.
 2. Javascript is the programming language for the web
-**Data Types Review**
+### Datatypes Review
 - This ia a string
 - ```x = "Hello World"; ```
 - // This is an integer
